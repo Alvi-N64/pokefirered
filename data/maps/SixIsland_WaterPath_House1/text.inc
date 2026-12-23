@@ -4,13 +4,13 @@ SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
     .string "Love it, need it, HERACROSS!$"
 
 SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
-    .string "Eeeeek!\n"
-    .string "That's a HERACROSS!\p"
+    .string "Iiihh!\n"
+    .string "I-itu HERACROSS!\p"
     .string "Please, please, may I measure how\n"
     .string "big it is?$"
 
 SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward::
-    .string "Eeeek, it's {STR_VAR_2} inches!\n"
+    .string "Iiihh, itu {STR_VAR_2} senti!\n"
     .string "I've never seen anything like this!\l"
     .string "You deserve a reward!$"
 
@@ -21,14 +21,14 @@ SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
     .string "HERACROSS!$"
 
 SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore::
-    .string "Huh? This {STR_VAR_2}-inch measurement…\n"
-    .string "Oh, boo! It's the same as before.$"
+    .string "Eh? Ini cuma {STR_VAR_2} senti…\n"
+    .string "Haduuuh! Sama aja kayak sebelumnya.$"
 
 SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest::
-    .string "Oh, it's just {STR_VAR_2} inches.\n"
-    .string "The HERACROSS before was bigger.\p"
-    .string "It was {STR_VAR_3} inches, the biggest\n"
-    .string "HERACROSS you've brought me.$"
+    .string "Oh, ini cuma {STR_VAR_2} senti.\n"
+    .string "HERACROSS yang sebelumnya lebih besar.\p"
+    .string "{STR_VAR_3} senti, itu HERACROSS\n"
+    .string "terbesar yang kau tunjukkan padaku.$"
 
 SixIsland_WaterPath_House1_Text_ThisWontDo::
     .string "Oh, no! This won't do!\p"
@@ -42,7 +42,7 @@ SixIsland_WaterPath_House1_Text_YourBagIsFull::
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches::
     .string "The biggest HERACROSS that I have\n"
     .string "ever seen measured so far is:\p"
-    .string "{STR_VAR_3} inches!$"
+    .string "{STR_VAR_3} senti!$"
 
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
     .string "It's a blank chart of some sort.\p"
