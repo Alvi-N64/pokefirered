@@ -41,46 +41,46 @@ Route12_FishingHouse_Text_TryFishingBringMeMagikarp::
 
 Route12_FishingHouse_Text_OhMagikarpAllowMeToSee::
     .string "Oh? {PLAYER}?\n"
-    .string "Why, if it isn't a MAGIKARP!\p"
-    .string "Allow me to see it, quick!$"
+    .string "Itu... Kau menangkap MAGIKARP!\p"
+    .string "Sini, biar aku lihat!$"
 
 Route12_FishingHouse_Text_WhoaXInchesTakeThis::
-    .string "… … …Whoa!\n"
-    .string "{STR_VAR_2} inches!\p"
-    .string "You have a rare appreciation for\n"
-    .string "the fine, poetic aspects of fishing!\p"
-    .string "You must take this.\n"
-    .string "I insist!$"
+    .string "… … …Wahh!\n"
+    .string "{STR_VAR_2} senti!\p"
+    .string "Kau layak mendapat pujian\n"
+    .string "sebagai seorang pemancing hebat!\p"
+    .string "Ini ambil lah.\n"
+    .string "Jangan malu-malu!$"
 
 Route12_FishingHouse_Text_LookForwardToGreaterRecords::
-    .string "I'll look forward to seeing greater\n"
-    .string "records from you!$"
+    .string "Aku menunggumu menangkap yang\n"
+    .string "lebih besar!$"
 
 Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast::
-    .string "Huh?\n"
-    .string "{STR_VAR_2} inches?\p"
-    .string "This is the same size as the one\n"
-    .string "I saw before.$"
+    .string "Eh?\n"
+    .string "{STR_VAR_2} senti?\p"
+    .string "Ukurannya sama seperti yang\n"
+    .string "kulihat sebelumnya.$"
 
 Route12_FishingHouse_Text_HmmXInchesDoesntMeasureUp::
     .string "Hmm…\n"
-    .string "This one is {STR_VAR_2} inches long.\p"
-    .string "It doesn't measure up to the\n"
-    .string "{STR_VAR_3}-inch one you brought before.$"
+    .string "Yang ini panjangnya {STR_VAR_2} senti.\p"
+    .string "Ini tidak sebesar yang kau bawa\n"
+    .string "sebelumnya yang {STR_VAR_3} cm.$"
 
 Route12_FishingHouse_Text_DoesntLookLikeMagikarp::
-    .string "Uh… That doesn't look much like\n"
-    .string "a MAGIKARP.$"
+    .string "Eee… Sepertinya itu bukan\n"
+    .string "MAGIKARP.$"
 
 Route12_FishingHouse_Text_NoRoomForGift::
-    .string "Oh, no!\p"
-    .string "I had a gift for you, but you have\n"
-    .string "no room for it.$"
+    .string "Oh, tidak!\p"
+    .string "Aku punya hadiah untukmu,\n"
+    .string "tapi tasmu sudah tidak muat.$"
 
 Route12_FishingHouse_Text_MostGiganticMagikarpXInches::
-    .string "The most gigantic MAGIKARP\n"
-    .string "I have ever witnessed…\p"
-    .string "{STR_VAR_3} inches!$"
+    .string "I-ini MAGIKARP terbesar yang\n"
+    .string "pernah aku lihat…\p"
+    .string "{STR_VAR_3} senti!$"
 
 Route12_FishingHouse_Text_BlankChartOfSomeSort::
     .string "It's a blank chart of some sort.\p"
